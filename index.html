@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es" class="sin-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Electra Castillejense · Distribuidora de Energía Eléctrica (borrador)</title>
+  <link rel="icon" href="assets/img/logo/Favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <div class="borrador" role="note">Borrador de rediseño, no oficial <span>· Prueba de concepto sin relación con la web oficial</span></div>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="index.html">
+        <img src="assets/img/logo/Logo-Electra-Castillejense.png" alt="Electra Castillejense S.A. · Inicio" width="600" height="206">
+      </a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="barras" aria-hidden="true"></span> Menú
+      </button>
+      <nav class="nav" id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="empresa.html">Empresa</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li class="con-sub"><button class="sub-boton" type="button" aria-expanded="false" aria-controls="submenu-clientes">Clientes <span class="flecha" aria-hidden="true"></span></button><ul class="submenu" id="submenu-clientes"><li><span class="sub-titulo">Acceso y Conexión</span></li><li><a href="acceso-a-la-red.html">Acceso a la red</a></li><li><a href="comunicar-incidencia.html">Comunicar incidencia</a></li></ul></li>
+          <li><a href="noticias.html">Noticias</a></li>
+          <li><a class="boton" href="comunicar-incidencia.html">Comunicar incidencia</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="portada" aria-labelledby="titulo-portada">
+      <div class="portada__fotos">
+        <img class="activa" src="assets/img/fotos/fondo-electra-castillejense.png" alt="" width="1800" height="540">
+        <img src="assets/img/fotos/solar-panels-2.jpg" alt="" width="1800" height="512" loading="lazy">
+        <img src="assets/img/fotos/casti1.jpg" alt="" width="1049" height="623" loading="lazy">
+        <img src="assets/img/fotos/contratos.jpg" alt="" width="1600" height="1200" loading="lazy">
+      </div>
+      <div class="contenedor portada__contenido">
+        <h1 class="portada__titulo" id="titulo-portada">
+          <span class="linea"><span>¡Ahorra consultando</span></span>
+          <span class="linea"><span>tu curva de carga!</span></span>
+        </h1>
+        <a class="boton boton--blanco" href="#" aria-disabled="true" aria-describedby="nota-consultar">Consultar <span class="flecha-der" aria-hidden="true">→</span></a>
+        <span class="nota-borrador" id="nota-consultar">(No disponible en este borrador)</span>
+      </div>
+      <div class="portada__puntos" role="group" aria-label="Fotos de la portada">
+        <button type="button" data-foto="0" aria-current="true" aria-label="Foto 1"></button>
+        <button type="button" data-foto="1" aria-current="false" aria-label="Foto 2"></button>
+        <button type="button" data-foto="2" aria-current="false" aria-label="Foto 3"></button>
+        <button type="button" data-foto="3" aria-current="false" aria-label="Foto 4"></button>
+        <button type="button" class="portada__pausa" aria-pressed="false" aria-label="Pausar el pase de fotos">❚❚</button>
+      </div>
+      <span class="portada__scroll" aria-hidden="true"></span>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-distribuidora">
+      <div class="contenedor">
+        <div class="dos-columnas">
+          <h2 class="titulo-grande revelar" id="titulo-distribuidora">Distribuidora de Energía Eléctrica</h2>
+          <div>
+            <p class="entradilla revelar" data-retardo="1">Durante sus más de 70 años de vida, Electra Castillejense S.A. distribuye energía eléctrica en las localidades de Villanueva de los Castillejos, El Almendro y fincas del término municipal de Puebla de Guzmán.</p>
+            <p class="revelar" data-retardo="2">No ha dejado de crecer y mejorar sus instalaciones para ofrecer una mayor calidad del servicio.</p>
+          </div>
+        </div>
+        <div class="cifras">
+          <div class="cifra">
+            <span class="sr-only">+ de 9.5 millones. Kilovatios distribuídos al año</span>
+            <span aria-hidden="true">
+              <span class="cifra__pre">+ de</span>
+              <span class="cifra__numero"><span data-contar="9.5" data-decimales="1">9.5</span> <span style="font-size:.45em;letter-spacing:-.01em">millones</span></span>
+              <span class="cifra__texto">Kilovatios distribuídos al año</span>
+            </span>
+          </div>
+          <div class="cifra">
+            <span class="sr-only">+ de 130. Kilómetros de líneas</span>
+            <span aria-hidden="true">
+              <span class="cifra__pre">+ de</span>
+              <span class="cifra__numero" data-contar="130">130</span>
+              <span class="cifra__texto">Kilómetros de líneas</span>
+            </span>
+          </div>
+          <div class="cifra">
+            <span class="sr-only">+ de 70 años de experiencia en el sector</span>
+            <span aria-hidden="true">
+              <span class="cifra__pre">+ de</span>
+              <span class="cifra__numero"><span data-contar="70">70</span> <span style="font-size:.45em;letter-spacing:-.01em">años</span></span>
+              <span class="cifra__texto">de experiencia en el sector</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="banda" aria-label="Solicitud de punto de acceso">
+      <div class="contenedor">
+        <p class="revelar">¿Tienes una propiedad sin servicio eléctrico? Déjanos ayudarte.</p>
+        <a class="boton boton--blanco revelar" data-retardo="1" href="acceso-a-la-red.html">Solicita Punto de Acceso <span class="flecha-der" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="seccion seccion--gris" aria-labelledby="titulo-noticias">
+      <div class="contenedor">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:2.5rem">
+          <h2 class="titulo-grande revelar" id="titulo-noticias" style="margin:0">NOTICIAS</h2>
+          <a class="boton revelar" href="noticias.html">Noticias <span class="flecha-der" aria-hidden="true">→</span></a>
+        </div>
+        <div class="rejilla-noticias" data-noticias-portada="9" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="solar" aria-label="Energía fotovoltaica">
+      <img src="assets/img/fotos/solar-panels-2.jpg" alt="" width="1800" height="512" loading="lazy" data-parallax>
+      <div class="contenedor">
+        <p class="revelar"><span class="sr-only">Más del 15% de la energía distribuida procede de plantas fotovoltaicas conectadas a nuestra red de distribución.</span><span aria-hidden="true">Más del <strong><span class="cifra__numero" data-contar="15">15</span><span class="cifra__numero">%</span></strong> de la energía distribuida procede de plantas fotovoltaicas conectadas a nuestra red de distribución.</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div>
+          <div class="pie__logo"><img src="assets/img/logo/Electra-Castillejense-Simple-Blanco-272x74.png" alt="Electra Castillejense" width="272" height="74"></div>
+          <address>
+            Electra Castillejense S.A.<br>
+            C/ Monte, 24<br>
+            Villanueva de los Castillejos<br>
+            21540, Huelva<br>
+            Teléfono: <a href="tel:+34959387006">959 387 006</a><br>
+            <span class="urg">URGENCIAS: <a href="tel:+34900373746">900 373 746</a></span>
+          </address>
+        </div>
+        <div>
+          <h2>Enlaces</h2>
+          <ul>
+            <li><a href="https://www.cnmc.es/ambitos-de-actuacion/energia/mercado-electrico" rel="noopener">Listado de Comercializadoras</a></li>
+            <li><span class="enlace-off" title="No incluido en este borrador">Aviso Legal</span></li>
+            <li><span class="enlace-off" title="No incluido en este borrador">Política de Privacidad</span></li>
+          </ul>
+        </div>
+        <div class="pie__bited">
+          <p>Desarrollado por Bited<br><a href="https://www.bited.es" rel="noopener">www.bited.es</a></p>
+          <img src="assets/img/logo/Bited-Logo-Web-blanco.png" alt="Bited" width="202" height="100">
+        </div>
+      </div>
+      <p class="pie__base">Copyright 2022 Electra Castillejense, Distribuidora de energía eléctrica | Todos los derechos reservados</p>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+  <script src="js/noticias.js" defer></script>
+</body>
+</html>
