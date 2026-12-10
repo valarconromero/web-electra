@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es" class="sin-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Comunicar incidencia · Electra Castillejense (borrador)</title>
+  <link rel="icon" href="assets/img/logo/Favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <div class="borrador" role="note">Borrador de rediseño, no oficial <span>· Prueba de concepto sin relación con la web oficial</span></div>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="index.html">
+        <img src="assets/img/logo/Logo-Electra-Castillejense.png" alt="Electra Castillejense S.A. · Inicio" width="600" height="206">
+      </a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="barras" aria-hidden="true"></span> Menú
+      </button>
+      <nav class="nav" id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="empresa.html">Empresa</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li class="con-sub"><button class="sub-boton" type="button" aria-expanded="false" aria-controls="submenu-clientes">Clientes <span class="flecha" aria-hidden="true"></span></button><ul class="submenu" id="submenu-clientes"><li><span class="sub-titulo">Acceso y Conexión</span></li><li><a href="acceso-a-la-red.html">Acceso a la red</a></li><li><a href="comunicar-incidencia.html" aria-current="page">Comunicar incidencia</a></li></ul></li>
+          <li><a href="noticias.html">Noticias</a></li>
+          <li><a class="boton" href="comunicar-incidencia.html" aria-current="page">Comunicar incidencia</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="pagina-cabecera">
+      <img src="assets/img/fotos/fondo-electra-castillejense.png" alt="" data-parallax style="object-position:40% center">
+      <div class="contenedor">
+        <nav class="migas" aria-label="Migas de pan"><ol><li><a href="index.html">Inicio</a></li><li><span aria-current="page">Comunicar incidencia</span></li></ol></nav>
+        <h1>Comunicar incidencia</h1>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor dos-columnas">
+        <div>
+          <p class="entradilla revelar">Si quiere enviarnos cualquier incidencia que haya detectado en nuestra red de distribución o quiere hacernos algún comentario en relación a la misma, rellene el siguiente formulario:</p>
+          <ul class="contacto-datos revelar" data-retardo="1">
+            <li class="urgencias"><span class="dato">URGENCIAS</span><a href="tel:+34900373746">900 373 746</a></li>
+          </ul>
+          <figure class="foto foto--pequena revelar-foto" style="--max:300px;margin-inline:0">
+            <img src="assets/img/fotos/incidencia.jpg" alt="" width="300" height="300" loading="lazy">
+          </figure>
+        </div>
+        <form class="formulario revelar" data-retardo="1" data-maqueta action="#" method="post" novalidate>
+          <div class="campo"><label for="i-nombre">Nombre y Apellidos</label><input id="i-nombre" name="nombre" type="text" autocomplete="name" required></div>
+          <div class="campo"><label for="i-telefono">Teléfono</label><input id="i-telefono" name="telefono" type="tel" autocomplete="tel" required></div>
+          <div class="campo"><label for="i-email">Email</label><input id="i-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="campo"><label for="i-direccion">Dirección</label><input id="i-direccion" name="direccion" type="text" autocomplete="street-address" required></div>
+          <div class="campo"><label for="i-incidencia">Incidencia</label><textarea id="i-incidencia" name="incidencia"></textarea></div>
+          <div class="casilla"><input id="i-acepto" type="checkbox" required><label for="i-acepto">Acepto la Política de Privacidad y el Aviso Legal</label></div>
+          <div class="rgpd">
+            <p><strong>INFORMACIÓN SOBRE PROTECCIÓN DE DATOS</strong></p>
+            <p style="margin:0"><strong>Responsable del tratamiento:</strong> Electra Castillejense, S.A. <strong>Finalidad del tratamiento:</strong> Gestión y control de las relaciones contractuales, así como para la actividad de publicidad o de prospección comercial sobre nuestros productos y servicios. <strong>Legitimación del tratamiento:</strong> Consentimiento inequívoco del interesado. <strong>Destinatarios:</strong> No se cederán datos a terceros, salvo obligación legal. <strong>Derechos:</strong> Acceso, rectificación y supresión de los datos, así como otros derechos, como se explica en la información adicional.</p>
+          </div>
+          <button class="boton" type="submit">Enviar</button>
+          <p class="aviso-form" role="status" tabindex="-1" hidden>Formulario de demostración: en este borrador no se envía ningún dato.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div>
+          <div class="pie__logo"><img src="assets/img/logo/Electra-Castillejense-Simple-Blanco-272x74.png" alt="Electra Castillejense" width="272" height="74"></div>
+          <address>
+            Electra Castillejense S.A.<br>
+            C/ Monte, 24<br>
+            Villanueva de los Castillejos<br>
+            21540, Huelva<br>
+            Teléfono: <a href="tel:+34959387006">959 387 006</a><br>
+            <span class="urg">URGENCIAS: <a href="tel:+34900373746">900 373 746</a></span>
+          </address>
+        </div>
+        <div>
+          <h2>Enlaces</h2>
+          <ul>
+            <li><a href="https://www.cnmc.es/ambitos-de-actuacion/energia/mercado-electrico" rel="noopener">Listado de Comercializadoras</a></li>
+            <li><span class="enlace-off" title="No incluido en este borrador">Aviso Legal</span></li>
+            <li><span class="enlace-off" title="No incluido en este borrador">Política de Privacidad</span></li>
+          </ul>
+        </div>
+        <div class="pie__bited">
+          <p>Desarrollado por Bited<br><a href="https://www.bited.es" rel="noopener">www.bited.es</a></p>
+          <img src="assets/img/logo/Bited-Logo-Web-blanco.png" alt="Bited" width="202" height="100">
+        </div>
+      </div>
+      <p class="pie__base">Copyright 2022 Electra Castillejense, Distribuidora de energía eléctrica | Todos los derechos reservados</p>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

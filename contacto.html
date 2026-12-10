@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es" class="sin-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Contacto · Electra Castillejense (borrador)</title>
+  <link rel="icon" href="assets/img/logo/Favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <div class="borrador" role="note">Borrador de rediseño, no oficial <span>· Prueba de concepto sin relación con la web oficial</span></div>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="index.html">
+        <img src="assets/img/logo/Logo-Electra-Castillejense.png" alt="Electra Castillejense S.A. · Inicio" width="600" height="206">
+      </a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="barras" aria-hidden="true"></span> Menú
+      </button>
+      <nav class="nav" id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="empresa.html">Empresa</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+          <li class="con-sub"><button class="sub-boton" type="button" aria-expanded="false" aria-controls="submenu-clientes">Clientes <span class="flecha" aria-hidden="true"></span></button><ul class="submenu" id="submenu-clientes"><li><span class="sub-titulo">Acceso y Conexión</span></li><li><a href="acceso-a-la-red.html">Acceso a la red</a></li><li><a href="comunicar-incidencia.html">Comunicar incidencia</a></li></ul></li>
+          <li><a href="noticias.html">Noticias</a></li>
+          <li><a class="boton" href="comunicar-incidencia.html">Comunicar incidencia</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="pagina-cabecera">
+      <img src="assets/img/fotos/fondo-electra-castillejense.png" alt="" data-parallax style="object-position:62% center">
+      <div class="contenedor">
+        <nav class="migas" aria-label="Migas de pan"><ol><li><a href="index.html">Inicio</a></li><li><span aria-current="page">Contacto</span></li></ol></nav>
+        <h1>Contacto</h1>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor dos-columnas">
+        <div>
+          <h2 class="titulo-grande revelar">Estamos en Vva. Castillejos</h2>
+          <ul class="contacto-datos revelar" data-retardo="1">
+            <li><span class="dato">Electra Castillejense S.A.</span><span class="valor">C/ Monte, 24<br>Villanueva de los Castillejos<br>21540, Huelva</span></li>
+            <li><span class="dato">Teléfono</span><a href="tel:+34959387006">959 387 006</a></li>
+            <li class="urgencias"><span class="dato">URGENCIAS</span><a href="tel:+34900373746">900 373 746</a></li>
+          </ul>
+          <figure class="foto foto--pequena foto--marco revelar-foto" style="--max:600px"><img src="assets/img/fotos/fachada.jpg" alt="Fachada de la sede de Electra Castillejense, S.A." width="600" height="486" loading="lazy"></figure>
+        </div>
+        <form class="formulario revelar" data-retardo="1" data-maqueta action="#" method="post" novalidate>
+          <div class="campo"><label for="c-nombre">Nombre</label><input id="c-nombre" name="nombre" type="text" autocomplete="name" required></div>
+          <div class="campo"><label for="c-telefono">Teléfono</label><input id="c-telefono" name="telefono" type="tel" autocomplete="tel" required></div>
+          <div class="campo"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="campo"><label for="c-mensaje">Mensaje</label><textarea id="c-mensaje" name="mensaje"></textarea></div>
+          <div class="casilla"><input id="c-acepto" type="checkbox" required><label for="c-acepto">Acepto la Política de Privacidad y el Aviso Legal</label></div>
+          <div class="casilla"><input id="c-comerciales" type="checkbox"><label for="c-comerciales">Deseo recibir comunicaciones comerciales de sus productos y servicios</label></div>
+          <div class="rgpd">
+            <p><strong>INFORMACIÓN SOBRE PROTECCIÓN DE DATOS</strong></p>
+            <p style="margin:0"><strong>Responsable del tratamiento:</strong> Electra Castillejense, S.A. <strong>Finalidad del tratamiento:</strong> Gestión y control de las relaciones contractuales, así como para la actividad de publicidad o de prospección comercial sobre nuestros productos y servicios. <strong>Legitimación del tratamiento:</strong> Consentimiento inequívoco del interesado. <strong>Destinatarios:</strong> No se cederán datos a terceros, salvo obligación legal. <strong>Derechos:</strong> Acceso, rectificación y supresión de los datos, así como otros derechos, como se explica en la información adicional.</p>
+          </div>
+          <button class="boton" type="submit">Enviar</button>
+          <p class="aviso-form" role="status" tabindex="-1" hidden>Formulario de demostración: en este borrador no se envía ningún dato.</p>
+        </form>
+      </div>
+    </section>
+    <section class="seccion seccion--gris" style="padding-top:0;background:linear-gradient(var(--blanco) 50%, var(--gris-050) 50%)">
+      <div class="contenedor">
+        <div class="mapa revelar">
+          <iframe title="Mapa de Villanueva de los Castillejos (OpenStreetMap)" loading="lazy" referrerpolicy="no-referrer"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-7.2840%2C37.4960%2C-7.2600%2C37.5060&amp;layer=mapnik&amp;marker=37.5010%2C-7.2720"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div>
+          <div class="pie__logo"><img src="assets/img/logo/Electra-Castillejense-Simple-Blanco-272x74.png" alt="Electra Castillejense" width="272" height="74"></div>
+          <address>
+            Electra Castillejense S.A.<br>
+            C/ Monte, 24<br>
+            Villanueva de los Castillejos<br>
+            21540, Huelva<br>
+            Teléfono: <a href="tel:+34959387006">959 387 006</a><br>
+            <span class="urg">URGENCIAS: <a href="tel:+34900373746">900 373 746</a></span>
+          </address>
+        </div>
+        <div>
+          <h2>Enlaces</h2>
+          <ul>
+            <li><a href="https://www.cnmc.es/ambitos-de-actuacion/energia/mercado-electrico" rel="noopener">Listado de Comercializadoras</a></li>
+            <li><span class="enlace-off" title="No incluido en este borrador">Aviso Legal</span></li>
+            <li><span class="enlace-off" title="No incluido en este borrador">Política de Privacidad</span></li>
+          </ul>
+        </div>
+        <div class="pie__bited">
+          <p>Desarrollado por Bited<br><a href="https://www.bited.es" rel="noopener">www.bited.es</a></p>
+          <img src="assets/img/logo/Bited-Logo-Web-blanco.png" alt="Bited" width="202" height="100">
+        </div>
+      </div>
+      <p class="pie__base">Copyright 2022 Electra Castillejense, Distribuidora de energía eléctrica | Todos los derechos reservados</p>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
